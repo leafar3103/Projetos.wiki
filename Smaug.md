@@ -28,10 +28,10 @@ Além disso é importante a definição do grupo, que irá desenvolver o projeto
 </p>
 
 <br>
-<li><h3>Tema</h3></li>
+<li><h3><u>Tema</u></h3></li>
 <p>No decorrer do semestre o tema é livre, porém é necessário que se respeite as linguagens do semestre para que possa se ter a avaliação. Importante frizar que em algumas situações os professores acabam solicitando que seja incluido informações das respectivas matérias, como critério avaliativo.</p> 
 <p>No Segundo Semestre era necessário que o jogo fosse produzido com base em literatura para a estrutura do roteiro, assim como a utilização de uma biblioteca especifica para o desenvolvimento do jogo. </p>
-<li>Desenvolvimento</li>
+<li><h3><u>Desenvolvimento</u></h3></li>
 <p>Para o desenvolvimento do Jogo é importante levar algumas coisas em consideração:</p>
 <ul>
 <li> Roteiro </li>
