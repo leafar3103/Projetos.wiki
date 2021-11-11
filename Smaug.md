@@ -14,21 +14,21 @@ Esse projeto tem como objetivo, proporcionar aos alunos uma experiência prátic
 
 <p> O projeto funciona da seguinte maneira:
 <ul>
-<li><u>Semestre</u></li>
+<li><h3><u>Semestre</u></h3></li>
 <p>Definição do Semestre: A cada semestre muda o escopo do projeto, devido as ferramentas e conceitos aprendidos no semestre, esse é um ponto importante pois no decorrer de cada semestre as <b>linguagens de desenvolvimento</b> e <b>Engine</b> mudam.
 Além disso é importante a definição do grupo, que irá desenvolver o projeto, podendo ser ele individual ou mesmo com até 5 integrantes. 
 <ul>
-<li>1º Semestre, eu utilizei o <b>Scratch</b> como ferramenta de desenvolvimento, esse foi um projeto que realizei de forma individual, porém devido a mudança da grade do curso, atualmente é utilizado o <b>Construct.</b> </li>
-<li>2º Semestre, eu utilizei o <b>Python</b>com a biblioteca Pygame como ferramenta de desenvolvimento, no meu caso foi um trabalho realizado em grupo.</li>
-<li>3º Semestre, eu utilizei o <b>Java</b> com a biblioteca LibGDXcomo ferramenta de desenvolvimento, no meu caso foi um trabalho realizado em grupo.</li>
-<li>4º Semestre, eu utilizei o <b>Unity</b> como ferramenta de desenvolvimento, , no meu caso foi um trabalho realizado em grupo.</li>
-<li>5º Semestre, eu utilizei o <b>Unity</b> como ferramenta de desenvolvimento, , no meu caso foi um trabalho realizado individualmente. Inicio da preparação do TG(Trabalho de Graduação)</li>
-<li>6º Semestre, eu utilizei o <b>Unity</b> como ferramenta de desenvolvimento, <b>Conclusão do TG</b></li>
+<li><b>1º Semestre</b>, eu utilizei o <b>Scratch</b> como ferramenta de desenvolvimento, esse foi um projeto que realizei de forma individual, porém devido a mudança da grade do curso, atualmente é utilizado o <b>Construct.</b> </li><br />
+<li><b>2º Semestre</b>, eu utilizei o <b>Python</b>com a biblioteca Pygame como ferramenta de desenvolvimento, no meu caso foi um trabalho realizado em grupo.</li><br />
+<li><b>3º Semestre</b>, eu utilizei o <b>Java</b> com a biblioteca LibGDXcomo ferramenta de desenvolvimento, no meu caso foi um trabalho realizado em grupo.</li><br />
+<li><b>4º Semestre</b>, eu utilizei o <b>Unity</b> como ferramenta de desenvolvimento, , no meu caso foi um trabalho realizado em grupo.</li><br />
+<li><b>5º Semestre</b>, eu utilizei o <b>Unity</b> como ferramenta de desenvolvimento, , no meu caso foi um trabalho realizado individualmente. Inicio da preparação do TG(Trabalho de Graduação)</li><br />
+<li><b>6º Semestre</b>, eu utilizei o <b>Unity</b> como ferramenta de desenvolvimento, <b>Conclusão do TG</b></li><br />
 </ul>
 </p>
 
 <br>
-<li>Tema</li>
+<li><h3>Tema</h3></li>
 <p>No decorrer do semestre o tema é livre, porém é necessário que se respeite as linguagens do semestre para que possa se ter a avaliação. Importante frizar que em algumas situações os professores acabam solicitando que seja incluido informações das respectivas matérias, como critério avaliativo.</p> 
 <p>No Segundo Semestre era necessário que o jogo fosse produzido com base em literatura para a estrutura do roteiro, assim como a utilização de uma biblioteca especifica para o desenvolvimento do jogo. </p>
 <li>Desenvolvimento</li>
