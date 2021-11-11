@@ -40,8 +40,17 @@ Além disso é importante a definição do grupo, que irá desenvolver o projeto
 <li> Apresentação</li>
 <li> Codificação</li>
 <li> Game Design</li>
-</ul>
-<li>Pitch de Apresentação</li>
+</ul><br />
 
+<p>Dentro do processo de desenvolvimento o ideal é que a equipe trabalhe como no mercado de produção de games, onde cada integrante é responsável por um setor, no meu caso exceto o 1º semestre que eu fui responsável por todo o processo, nos outros semestres eu tomei conta da parte de concept do jogo. 
+Isso inclui desenvolvimento de personagens, cenários e outros assets. 
+</p>
+
+<li><h3><u>Pitch de Apresentação</h3></u></li>
+
+<p>O Pitch, é uma apresentação curta do projeto, para uma banca de professores, que vão avaliar o projeto, a viabilidade técnica, viabilidade comercial, a parte estética, essa apresentação costuma ter o prazo máximo de 5 a 8 minutos, caso o prazo estoure, é descontado pontos para a avaliação. 
+Após esse dia de apresentação a nota é lançada depois no sistema para que possa compor uma parte da nota do semestre.
+Os melhores trabalhos são publicados em plataformas de jogos e ocorre uma apresentação para outras turmas dentro de um outro evento da Faculdade.  
+</p>
 
 </body>
