@@ -18,7 +18,7 @@ Esse projeto tem como objetivo, proporcionar aos alunos uma experiência prátic
 <p>Definição do Semestre: A cada semestre muda o escopo do projeto, devido as ferramentas e conceitos aprendidos no semestre, esse é um ponto importante pois no decorrer de cada semestre as <b>linguagens de desenvolvimento</b> e <b>Engine</b> mudam.
 Além disso é importante a definição do grupo, que irá desenvolver o projeto, podendo ser ele individual ou mesmo com até 5 integrantes. 
 <ul>
-<li><b>1º Semestre</b>, eu utilizei o <b>Scratch</b> como ferramenta de desenvolvimento, esse foi um projeto que realizei de forma individual, porém devido a mudança da grade do curso, atualmente é utilizado o <b>Construct.</b> </li><br />
+<li><b>1º Semestre</b>, eu utilizei o <b>Scratch</b> como ferramenta de desenvolvimento, esse foi um projeto que realizei de forma individual, porém devido a mudança da grade do curso, atualmente é utilizado o <b>Construct.</b> </li><br>
 <li><b>2º Semestre</b>, eu utilizei o <b>Python</b>com a biblioteca Pygame como ferramenta de desenvolvimento, no meu caso foi um trabalho realizado em grupo.</li><br />
 <li><b>3º Semestre</b>, eu utilizei o <b>Java</b> com a biblioteca LibGDXcomo ferramenta de desenvolvimento, no meu caso foi um trabalho realizado em grupo.</li><br />
 <li><b>4º Semestre</b>, eu utilizei o <b>Unity</b> como ferramenta de desenvolvimento, , no meu caso foi um trabalho realizado em grupo.</li><br />
