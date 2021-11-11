@@ -14,7 +14,13 @@ Esse projeto tem como objetivo, proporcionar aos alunos uma experiência prátic
 
 <p> O projeto funciona da seguinte maneira:
 <ul>
-<li>Semestre</li>
+<li><u>Semestre</u></li>
+<p>Definição do Semestre: A cada semestre muda o escopo do projeto, devido as ferramentas e conceitos aprendidos no semestre, esse é um ponto importante pois no decorrer de cada semestre as <b>linguagens de desenvolvimento</b> e <b>Engine</b> mudam. 
+<ul>
+<li>1º Semestre</li>
+</ul>
+</p>
+
 <li>Tema</li>
 <li>Desenvolvimento</li>
 <li>Pitch de Apresentação</li>
