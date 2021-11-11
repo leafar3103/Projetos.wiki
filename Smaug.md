@@ -8,7 +8,7 @@
 <table>
     <tr>
         <td>
-<a href="https://github.com/leafar3103/Fatec/blob/main/Concept%20Art%20553a747a98204657864baebdd9188a72Shape.png"><img width="150px"  src="https://github.com/leafar3103/Fatec/blob/main/Concept%20Art%20553a747a98204657864baebdd9188a72/Shape.png"/></a>
+<a href="https://github.com/leafar3103/Fatec/blob/main/Concept%20Art%20553a747a98204657864baebdd9188a72Shape.png"><img width="200px"  src="https://github.com/leafar3103/Fatec/blob/main/Concept%20Art%20553a747a98204657864baebdd9188a72/Shape.png"/></a>
 </td>
     <td>
 Após o desenvolvimento desse processo começamos a refinar o shape e modelar o personagem, pra isso será utilizado o processo de blocagem, que consistem em definir as formas e características básicas como braços, pernas, troncos.
