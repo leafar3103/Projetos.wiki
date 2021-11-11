@@ -10,6 +10,8 @@ Todo esse processo, é voltado a retribuir o conhecimento adquirido, aos novos p
 ## No seguimento de inclusão eu detalho um pouco do processo que está sendo realizado para que possa ser implementada ferramentas e recursos que visem a inclusão de surdos nesse universo virtual e dos games.
 ### [Inclusão](https://github.com/leafar3103/Projetos/wiki/Inclus%C3%A3o)
 
+## Smaug
+O que é o SMAUG, e algumas questões que são fundamentais para o desenvolvimento do projeto. 
 
 ## Para compreender um pouco melhor a estrutura do projeto recomendo a leitura do que é o SMAUG.
 ### [Smaug](https://github.com/leafar3103/Projetos/wiki/Smaug)
