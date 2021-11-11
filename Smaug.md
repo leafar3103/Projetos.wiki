@@ -15,12 +15,14 @@ Esse projeto tem como objetivo, proporcionar aos alunos uma experiência prátic
 <p> O projeto funciona da seguinte maneira:
 <ul>
 <li><u>Semestre</u></li>
-<p>Definição do Semestre: A cada semestre muda o escopo do projeto, devido as ferramentas e conceitos aprendidos no semestre, esse é um ponto importante pois no decorrer de cada semestre as <b>linguagens de desenvolvimento</b> e <b>Engine</b> mudam. 
+<p>Definição do Semestre: A cada semestre muda o escopo do projeto, devido as ferramentas e conceitos aprendidos no semestre, esse é um ponto importante pois no decorrer de cada semestre as <b>linguagens de desenvolvimento</b> e <b>Engine</b> mudam.
+Além disso é importante a definição do grupo, que irá desenvolver o projeto, podendo ser ele individual ou mesmo com até 5 integrantes. 
 <ul>
-<li>1º Semestre</li>
+<li>1º Semestre, eu utilizei o <b>Scrath</b> como ferramenta de desenvolvimento, porém devido a mudança da grade do curso, atualmente é utilizado o <b>Construct</b> </li>
 </ul>
 </p>
 
+<br>
 <li>Tema</li>
 <li>Desenvolvimento</li>
 <li>Pitch de Apresentação</li>
