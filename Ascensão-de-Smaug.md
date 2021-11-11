@@ -4,6 +4,13 @@ A proposta da gamificação é fazer com que o aluno possa se engajar e buscar i
 Mas o ponto fundamental é construir uma cultura colaborativa, onde os próprios alunos vão expandindo esse universo, sempre visando a inclusão e a liberdade, para que a comunidade possa ajudar a construir uma nova comunidade. 
 Todo esse processo, é voltado a retribuir o conhecimento adquirido, aos novos profissionais do mercado, como um legado academico e de alguma forma auxiliando aqueles que vem da periferia e não tiveram oportunidades de estudar ou mesmo obter informações prévias ao curso. 
 
+## Inclusão
+ Um ponto importante que o projeto visa abordar é uma forma de inclusão a todo tipo de pessoa, nessa fase inicial do projeto está sendo analisada uma forma de inclusão a comunidade surda, para que os surdos possam interagir com o jogo e o processo de gamificação.
+
+## No seguimento de inclusão eu detalho um pouco do processo que está sendo realizado para que possa ser implementada ferramentas e recursos que visem a inclusão de surdos nesse universo virtual e dos games.
+### [Inclusão](https://github.com/leafar3103/Projetos/wiki/Inclus%C3%A3o)
+
+
 ## Para compreender um pouco melhor a estrutura do projeto recomendo a leitura do que é o SMAUG.
 ### [Smaug](https://github.com/leafar3103/Projetos/wiki/Smaug)
 
