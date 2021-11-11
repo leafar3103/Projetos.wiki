@@ -12,4 +12,12 @@ Esse projeto tem como objetivo, proporcionar aos alunos uma experiência prátic
 </p>
 <h2> Funcionamento do Projeto </h2>
 
+<p> O projeto funciona da seguinte maneira:
+<ul>
+<li>Semestre</li>
+<li>Tema</li>
+<li>Desenvolvimento</li>
+<li>Pitch de Apresentação</li>
+
+
 </body>
