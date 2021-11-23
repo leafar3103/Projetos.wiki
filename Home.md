@@ -2,4 +2,5 @@
 
 Game play realizada, para efetuar os testes de menu, configurações e mecânicas básica do projeto, incluindo as Urls e mine game.  
 ## Ascensão de Smaug Game play
-[Game Play de Teste Integra](https://youtu.be/1LFWNRorfiY)
+[Nosso Site do Projeto](https://leafar3103.github.io/Projetos/)
+
