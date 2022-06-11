@@ -6,7 +6,7 @@
 </body>
 <!-- <div class="page-header-icon page-header-icon-with-cover"><span class="icon">✏️</span></div><h1 class="page-title">Concept Art</h1></header><div class="page-body"><h1 id="45d9038b-6ef3-46a1-b4d1-50ac2bf3dd94" class=""></h1><h2 id="005d751c-96b8-4e6d-81b4-56c6ea126054" class="">Shape</h2><hr id="160ef0cf-937a-4c77-9fbb-9c3b8454b4e6"/><h3 id="f1c7b4b3-325c-4df9-b7b6-f8d78be9d55b" class="">Anahi Shape</h3><div id="339c5415-598a-4fd5-82e0-c6d41e5e69d3" class="column-list"><div id="23142bbc-b97f-47b6-95d2-a65c59b5ab6f" style="width:18.75%" class="column"><figure id="553a747a-9820-4657-864b-aebdd9188a72" class="image"></figure><b>Inline</b><p id="4ba9f41c-5e21-4ee4-8bcf-69c804d00e83" class=""> </p></div><div id="19011339-3907-4347-90ef-1b56606aaa6a" style="width:81.25000000000004%" class="column"><figure id="fdc8e262-5be7-4176-a7ae-6b90308fb03a" class="image"><a href="https://github.com/leafar3103/Fatec/blob/main/Concept%20Art%20553a747a98204657864baebdd9188a72/Anahi-Spine.png"><img style="width:240px" src="https://github.com/leafar3103/Fatec/blob/main/Concept%20Art%20553a747a98204657864baebdd9188a72/Anahi-Spine.png"/></a></figure><p id="3432085f-bd29-4739-bd94-70acd285f7b8" class=""> -->
 
-<h2>Processo de construção de personagem</h2>
+<h2>Processo de construção de personagem 2D</h2>
 <table>
     <tr>
         <td>
